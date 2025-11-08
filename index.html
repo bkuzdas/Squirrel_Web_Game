@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!--
+    Squirrel's Winter Rush
+    A browser-based game where you collect nuts before winter arrives
+    
+    Copyright (c) 2025 Brian Kuzdas
+    All rights reserved.
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Squirrel's Winter Rush 🐿️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="title-screen" id="titleScreen">
+            <h1>🐿️ Squirrel's Winter Rush</h1>
+            <p class="author">by Brian Kuzdas</p>
+            <p class="subtitle">Autumn is fading... Winter is coming!</p>
+            <div class="instructions">
+                <h2>How to Play</h2>
+                <p><strong>Goal:</strong> Collect 50 nuts before winter arrives!</p>
+                <p><strong>Time Limit:</strong> 2 minutes (120 seconds)</p>
+                <p><strong>Controls:</strong></p>
+                <ul>
+                    <li>← → or A/D - Move left/right</li>
+                    <li>↑ or W or SPACE - Jump</li>
+                </ul>
+                <p class="warning">⚠️ Watch the seasons change as time runs out!</p>
+            </div>
+            <button class="start-button" id="startButton">START GAME</button>
+        </div>
+        <canvas id="game"></canvas>
+    </div>
+    
+    <script src="https://unpkg.com/kaboom@2000.2.10/dist/kaboom.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
+

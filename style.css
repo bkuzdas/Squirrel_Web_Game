@@ -1,0 +1,157 @@
+/*
+ * Squirrel's Winter Rush - Stylesheet
+ * A browser-based game where you collect nuts before winter arrives
+ * 
+ * Copyright (c) 2025 Brian Kuzdas
+ * All rights reserved.
+ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.game-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    height: 600px;
+}
+
+canvas {
+    display: block;
+    border: 4px solid #2c3e50;
+    border-radius: 8px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    background: #87CEEB;
+}
+
+.title-screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #ff9a56 0%, #ff6a00 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    border-radius: 8px;
+    padding: 40px;
+    text-align: center;
+}
+
+.title-screen.hidden {
+    display: none;
+}
+
+h1 {
+    font-size: 3.5em;
+    color: #fff;
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3);
+    margin-bottom: 10px;
+    animation: bounce 1s ease-in-out infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.author {
+    font-size: 1em;
+    color: #fff;
+    margin-bottom: 5px;
+    font-style: italic;
+    opacity: 0.9;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    font-size: 1.2em;
+    color: #ffe4b5;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.instructions {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    max-width: 500px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.instructions h2 {
+    color: #ff6a00;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+.instructions p {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+.instructions ul {
+    list-style: none;
+    text-align: left;
+    color: #333;
+    margin-top: 10px;
+}
+
+.instructions li {
+    padding: 5px 0;
+}
+
+.warning {
+    color: #d32f2f !important;
+    font-weight: bold;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+}
+
+.start-button {
+    font-family: 'Courier New', monospace;
+    font-size: 1.5em;
+    padding: 15px 40px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.start-button:hover {
+    background: #45a049;
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.start-button:active {
+    transform: scale(0.98);
+}
+
